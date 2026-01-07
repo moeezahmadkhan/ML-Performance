@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.env/
+
+# Data & Large Files
+archive/
+subset_dataset/
+*.zip
+*.crdownload
+*.pdf
+*.docx
+*.pptx
+
+# Python/Notebook Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
